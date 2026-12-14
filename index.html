@@ -1,21 +1,21 @@
-`<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Dad-Jokes!</title>
-<link rel="stylesheet" type="text/css" href="joke.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Client-side Dad Jokes generator fetching random jokes on demand from the keyless icanhazdadjoke API." />
+  <title>Dad Jokes Generator</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%23facc15'/%3E%3Ccircle cx='25' cy='27' r='3' fill='%230f172a'/%3E%3Ccircle cx='39' cy='27' r='3' fill='%230f172a'/%3E%3Cpath d='M23 36c3 6 15 6 18 0' fill='none' stroke='%230f172a' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" type="text/css" href="joke.css" />
 </head>
 <body>
+  <main class="card">
+    <p class="eyebrow">icanhazdadjoke API</p>
+    <h1>Dad Jokes Generator</h1>
+    <p id="jokeText" class="joke-text" role="status" aria-live="polite">Loading a joke...</p>
+    <button id="nextJokeBtn" type="button">Get Another Joke</button>
+  </main>
 
-<main>
-	<div>
-		<h1>Enjoy!</h1>
-		<pre></pre>
-		<button>Click for another!</button>
-	</div>
-	<script src="joke.js"></script>
-</main>
-
+  <script src="joke.js"></script>
 </body>
 </html>

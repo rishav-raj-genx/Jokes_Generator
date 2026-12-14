@@ -1,37 +1,97 @@
-*{
-	margin:0;
-	padding: 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body, html{
-	height:100vh;
-	width: 100vw;
-	font-size: 1em;
-	background-color: gray;
-	display: flex;
-	justify-content: center;
-	align-items: center;
+body {
+  min-height: 100vh;
+  width: 100%;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-div{
-	flex:1 1 0;
-	height: 15rem;
-	background-color: white;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	flex-direction: column;
-	padding: 0 2rem;
-	border-radius: 20px;
-	gap: 2rem;
+.card {
+  width: min(560px, 100%);
+  padding: 32px 26px;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
 }
 
-
-button{
-	height: 50px;
-	font-size: .7em;
-	border-radius: 30px;
-	background-color: yellow;
-	padding: 10px;
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #b45309;
 }
 
+h1 {
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
+}
+
+.joke-text {
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 16px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.joke-text.is-error {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background: #facc15;
+  color: #0f172a;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #eab308;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 24px 18px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
